@@ -40,6 +40,7 @@ chmod g+w temp/ resources/databases/ resources/logs/ resources/sessions/ public/
 
 ## 4. Setup your web server
 If your web server configuration is not detailed below, feel free to adapt and complete this wiki page.
+
 **Note:** point web root to `MediaDownloader/public` folder.
 
 ### 4.1. Apache 2.4 configuration as subfolder
