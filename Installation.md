@@ -42,7 +42,7 @@ chmod g+w temp/ resources/databases/ resources/logs/ resources/sessions/ public/
 If your web server configuration is not detailed below, feel free to adapt and complete this wiki page.
 
 ### 4.1. Apache 2.4 configuration as subfolder
-1. Create new file /etc/apache/conf-available/mediadownloader.conf and insert the following content:
+1. Create new file `/etc/apache/conf-available/mediadownloader.conf` and insert the following content:
 ```
 Alias /md /var/www/MediaDownloader/public
 
