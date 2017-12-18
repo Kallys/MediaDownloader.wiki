@@ -1,5 +1,5 @@
 Welcome to the MediaDownloader wiki!
 
-* [Installation](/MediaDownloader/wiki/Installation)
+* [Installation](/Kallys/MediaDownloader/wiki/Installation)
 
 Feel free to contribute to this wiki!
