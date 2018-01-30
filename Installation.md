@@ -66,7 +66,7 @@ If you choose to install MediaDownloader in a subfolder (ex: example.org/md/), a
 
 `RewriteBase /md/`
 
-### 5.1. Installation in subdomain
+### 5.2. Installation in subdomain
 If you choose to install MediaDownloader in a subdomain (ex: md.example.org), adjust the RewriteBase rule in the `public/.htaccess` file as follow:
 
 `RewriteBase /`
